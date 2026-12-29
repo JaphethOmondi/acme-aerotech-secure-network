@@ -1,0 +1,9 @@
+order,rule,source,destination,service,action
+1,INET-DMZ-HTTPS,Internet,192.168.10.10,TCP/443,Accept
+2,DMZ-DB,192.168.10.10,192.168.20.20,TCP/3306,Accept
+3,ENG-SFTP,192.168.60.0/24,192.168.20.30,TCP/22,Accept
+4,MGMT-ADMIN,192.168.30.0/24,Network devices and servers,TCP/22 TCP/443 UDP/161,Accept
+5,DEPT-ISOLATE,192.168.60-62.0/24,Other department VLANs,Any,Drop
+6,IOT-DENY,192.168.40.0/24,Internal VLANs,Any,Drop
+7,USER-MGMT-DENY,192.168.100.0/24,192.168.30.0/24,Any,Drop
+8,DEFAULT-DENY,Any,Any,Any,Drop
