@@ -21,3 +21,6 @@ Single flat subnet, one router, firewall and switch, plain FTP.
 
 ## Status
 Design only: the rules are not configured or tested. See section 7 of the report for limitations.
+
+## Licence
+MIT (see `LICENSE`). The starter diagram is course material and is not covered.
